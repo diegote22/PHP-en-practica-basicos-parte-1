@@ -1,0 +1,27 @@
+# Dependencias
+/vendor/
+composer.phar
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Caché y temporales
+*.cache
+.phpunit.result.cache
+/tmp/
+/cache/
+
+# Configuración de editores / IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
